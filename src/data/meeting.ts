@@ -48,9 +48,16 @@ const rhul = { name: meeting.host.name, url: meeting.host.url };
 export const loc: { name: string; role?: string; affiliation?: string; affiliationUrl?: string; url?: string }[] = [
   { name: 'Chris Lovell', role: 'Chair', affiliation: 'University of Cambridge', url: 'https://www.christopherlovell.co.uk/' },
   { name: 'Sotiria Fotopoulou', role: 'Chair', affiliation: 'University of Bristol', url: 'https://www.sotiriafotopoulou.com/' },
-  { name: 'Alessio Spurio Mancini', affiliation: rhul.name, affiliationUrl: rhul.url },
+  { name: 'Alessio Spurio Mancini', role: 'Chair', affiliation: rhul.name, affiliationUrl: rhul.url },
   { name: 'Carolina M. García López', affiliation: rhul.name, affiliationUrl: rhul.url },
 ];
+
+export const support = {
+  text: 'Supported by the Leverhulme Trust (Research Leadership Award RL-2025-056)',
+  name: 'Leverhulme Trust',
+  url: 'https://www.leverhulme.ac.uk/',
+  logo: 'support/leverhulme.png',
+};
 
 export const archive: {
   n: number;
